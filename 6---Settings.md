@@ -1,4 +1,4 @@
-# S3 Explorer
+# Settings
 
 Go to "Menu => Settings".
 
