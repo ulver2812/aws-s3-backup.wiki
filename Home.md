@@ -1,3 +1,5 @@
+![settings](https://raw.githubusercontent.com/ulver2812/aws-s3-backup/milestone-1.6.0/aws-s3-backup-icon.png)
+
 # Introduction
 
 This app allows you to use AWS (Amazon Web Services) S3 as backup system for desktop environments. 
