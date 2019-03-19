@@ -19,3 +19,5 @@ Go to "Menu => New Job".
 
 ## Selected files and directories Section
 Through this section you can select the files and folders associated to the job that will be sync with the S3 bucket.
+
+![settings](https://raw.githubusercontent.com/ulver2812/aws-s3-backup/milestone-1.6.0/preview/2.PNG)
