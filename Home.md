@@ -1,4 +1,7 @@
-![settings](https://raw.githubusercontent.com/ulver2812/aws-s3-backup/milestone-1.6.0/aws-s3-backup-icon.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ulver2812/aws-s3-backup/master/aws-s3-backup-icon.png" alt="AWS S3 Backup"/><br/>
+  Backup on AWS S3 ? Never been so easy!
+</p>
 
 # Introduction
 
